@@ -1,0 +1,17 @@
+{
+  "name": "proxy-backend",
+  "version": "1.0.0",
+  "description": "Proxy backend server with Bare and Wisp support for shreyasislocked",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@tomphttp/bare-server-node": "^2.0.4",
+    "wisp-server-node": "^1.1.4"
+  }
+}
